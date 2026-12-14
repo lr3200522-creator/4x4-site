@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><!-- preview for client review: remove when this goes live on the real domain -->
 <title>4X4 · חזק בשטח בשבילך</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Heebo";font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/heebo-hebrew.woff2) format("woff2");unicode-range:U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F}@font-face{font-family:"Heebo";font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/heebo-latin.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:"Amatic SC";font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/amatic-hebrew.woff2) format("woff2");unicode-range:U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F}@font-face{font-family:"Amatic SC";font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/amatic-latin.woff2) format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
 <style>
 /* ===== Tokens (from Figma) ===== */
 :root{
@@ -192,7 +191,7 @@ img{display:block}
 .founders{display:flex;gap:80px;align-items:center;padding-top:30px}
 .founder{display:flex;flex-direction:column;gap:14px;align-items:center}
 .founder .ring{width:212px;height:212px;border-radius:200px;background:var(--brand-grad);display:flex;align-items:center;justify-content:center}
-.founder .ring img{width:200px;height:200px;border-radius:50%;object-fit:cover}
+.founder .ring img{width:200px;height:200px;border-radius:50%;object-fit:cover;object-position:50% 12%}
 .founder .name{font-family:'Amatic SC',cursive;font-weight:700;font-size:40px;line-height:1.5;color:#5c4099;white-space:nowrap;text-align:center}
 .founder .role{font-size:14px;line-height:1.5;color:rgba(22,19,42,.6);white-space:nowrap;text-align:center}
 
@@ -665,8 +664,8 @@ body.hero-in .rail a{opacity:1;translate:0 0}
       <p>ככה אמר לנו ראש ישיבה שעבר אלינו מחברה אחרת, אחרי שהקמפיין שלו הצליח פי שניים. כמו רכב 4X4, אנחנו עוברים בכל שטח: כל קהילה, כל עדה וכל מוסד.</p>
     </div>
     <div class="founders">
-      <figure class="founder"><span class="ring"><img src="assets/founder-shimon.png" width="200" height="200" alt="שמעון דייויס"></span><figcaption><p class="name">שמעון דייויס</p><p class="role">יועץ אסטרטגי · מגזר חרדי</p></figcaption></figure>
-      <figure class="founder"><span class="ring"><img src="assets/founder-israel.png" width="200" height="200" alt="ישראל ברזיקובסקי"></span><figcaption><p class="name">ישראל ברזיקובסקי</p><p class="role">יועץ אסטרטגי · מגזר חרדי</p></figcaption></figure>
+      <figure class="founder"><span class="ring"><img src="assets/founder-shimon.jpg" width="200" height="200" alt="שמעון דייויס"></span><figcaption><p class="name">שמעון דייויס</p><p class="role">יועץ אסטרטגי · מגזר חרדי</p></figcaption></figure>
+      <figure class="founder"><span class="ring"><img src="assets/founder-israel.jpg" width="200" height="200" alt="ישראל ברזיקובסקי"></span><figcaption><p class="name">ישראל ברזיקובסקי</p><p class="role">יועץ אסטרטגי · מגזר חרדי</p></figcaption></figure>
     </div>
   </div>
 </section>
