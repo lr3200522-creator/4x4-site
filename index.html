@@ -480,7 +480,6 @@ body.hero-in .rail a{opacity:1;translate:0 0}
   .footer .r{flex-direction:column;align-items:center;gap:10px}
   .footer .r p{font-size:16px}
   .footer nav{flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:13px}
-  .footer [data-r]{opacity:1!important;transform:none!important} /* last thing on the page: may never cross the reveal line */
 }
 
 :focus-visible{outline:2px solid var(--pink);outline-offset:3px}
@@ -845,7 +844,7 @@ const REVEALS=[
   ['.filters','up',0,.2],['.camp','up',.09,.15],
   ['.about .eyebrow','up',0,0],['.about .q1','mask',0,.1],['.about .q2','mask',0,.25],['.about .top > p:last-child','up',0,.4],['.founder','scale',.15,.5],
   ['.contact h2 > span','mask',.12,0],['.contact .people','up',0,.35],['.contact .mail','up',0,.45],['.form','left',0,.15],
-  ['.footer .r','up',0,0],['.footer nav','up',0,.1],
+  
 ];
 if(!REDUCED){
   const groups=new Map();
